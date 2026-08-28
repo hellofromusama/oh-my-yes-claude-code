@@ -1,0 +1,13 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / local
+*.bak
+*.swp
+.idea/
+.vscode/
+
+# Local Claude Code state
+.claude/settings.local.json

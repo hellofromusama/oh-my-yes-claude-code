@@ -1,0 +1,13 @@
+{
+  "name": "oh-my-yes-claude-code",
+  "description": "Harness-engineering methodology for Claude Code: reusable skills for running multi-agent development conveyors - one issue, one agent, one PR, one merge.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Usama",
+    "url": "https://github.com/hellofromusama"
+  },
+  "homepage": "https://github.com/hellofromusama/oh-my-yes-claude-code",
+  "repository": "https://github.com/hellofromusama/oh-my-yes-claude-code",
+  "license": "MIT",
+  "keywords": ["claude-code", "multi-agent", "workflow", "conveyor", "skills", "methodology"]
+}

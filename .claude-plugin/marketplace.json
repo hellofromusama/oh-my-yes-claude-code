@@ -1,0 +1,22 @@
+{
+  "name": "oh-my-yes-claude-code",
+  "description": "Harness-engineering marketplace: the oh-my-yes-claude-code plugin for multi-agent development conveyors.",
+  "owner": {
+    "name": "Usama",
+    "url": "https://github.com/hellofromusama"
+  },
+  "plugins": [
+    {
+      "name": "oh-my-yes-claude-code",
+      "source": "./",
+      "description": "Harness-engineering methodology for Claude Code: reusable skills for running multi-agent development conveyors.",
+      "version": "1.0.0",
+      "author": { "name": "Usama" },
+      "displayName": "Oh My Yes Claude Code",
+      "homepage": "https://github.com/hellofromusama/oh-my-yes-claude-code",
+      "license": "MIT",
+      "keywords": ["multi-agent", "workflow", "conveyor", "skills", "methodology"],
+      "category": "workflow"
+    }
+  ]
+}
