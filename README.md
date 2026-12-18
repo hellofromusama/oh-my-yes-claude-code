@@ -47,6 +47,11 @@ there is nothing to configure. Restart Claude Code after installing.
 | [`agent-worktree-quirks`](skills/agent-worktree-quirks/SKILL.md) | Neutralise the traps every fresh agent worktree hits |
 | [`fail-visible-ai-checks`](skills/fail-visible-ai-checks/SKILL.md) | Make LLM-backed checks fail open for users but never silently |
 | [`session-skill-distillation`](skills/session-skill-distillation/SKILL.md) | Turn a session's hard-won lessons into reusable skills, one lesson each |
+| [`agent-wrapup`](skills/agent-wrapup/SKILL.md) | Finish a delegated agent properly: harvest lessons, clean up, verify, stop, close its pane |
+
+## Super harness
+
+How one lead agent runs several worker agents, with the person approving anything that cannot be undone: [`docs/super-harness.md`](docs/super-harness.md).
 
 ## Agent-fleet statusline
 
